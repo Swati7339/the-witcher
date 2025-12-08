@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+  <title>Document</title>
+  <style>
+    .image{
+      background-color: rgba(0, 0, 0, 0.586);
+      height: 300px;
+      width: 500px;
+      margin: 50px;
+      position: absolute;
+      transition: 2s ease-in;
+      z-index: 10;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      opacity: 0;         
+    }
+
+    .image:hover{
+      opacity: 1;
+    }
+        
+  </style>
+</head>
+<body>
+  <div class="image">
+    <p class="text-blue-300 bottom-0 font-bold">Web Development</p>
+  </div>
+
+  <div class="zoom" style="position: absolute; margin: 50px;">
+    <img src="https://images-static.naikaa.com/beauty-blog/wp-content/uploads/2024/04/perfume-banner-1.jpg" alt="" 
+    class="h-[300px] w-[500px]">  
+  </div>
+  
+</body>
+</html>
