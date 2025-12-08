@@ -201,7 +201,7 @@
     let message = document.querySelector('textarea').value;
     
     if (name === "") {
-      alert("Please enter your name");
+      alert("Please enter your Full name");
       return;   
     }
 
@@ -209,6 +209,10 @@
       alert("Please enter your mobile number");
       return;   
     }
+    if (mobile.length !== 10) {
+    alert("Mobile number must be exactly 10 digits");
+    return;
+}
     
     if (email === "") {
       alert("Please enter your email");
