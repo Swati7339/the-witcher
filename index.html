@@ -153,6 +153,14 @@
                 </div>
 
                 <div>
+                  <label class="font-semibold">Mobile</label>
+                  <input 
+                  type="number"
+                  class="w-full mt-1 p-2 border rounded-lg"
+                  placeholder="Enter your mobile number">
+                </div>
+
+                <div>
                   <label class="font-semibold">E-mail</label>
                   <input 
                   type="email"
@@ -188,11 +196,17 @@
     e.preventDefault();   
     
     let name = document.querySelector('input[type="text"]').value;
+    let mobile = document.querySelector('input[type="number"]').value;
     let email = document.querySelector('input[type="email"]').value;
     let message = document.querySelector('textarea').value;
     
     if (name === "") {
       alert("Please enter your name");
+      return;   
+    }
+
+    if (number === "") {
+      alert("Please enter your mobile number");
       return;   
     }
     
