@@ -184,15 +184,31 @@
             </footer>
           </div>
           <script>
-          document.querySelector("#contact").addEventListener("submit", function(e){
-              e.preventDefault();
-                 document.getElementById("formContainer").style.display = "none";
-                 document.getElementById("thanksMessage").style.display = "block";
-});
-</script>
-
-           
-        
-  
+  document.querySelector("#contact").addEventListener("submit", function(e) {
+    e.preventDefault();   
+    
+    let name = document.querySelector('input[type="text"]').value;
+    let email = document.querySelector('input[type="email"]').value;
+    let message = document.querySelector('textarea').value;
+    
+    if (name === "") {
+      alert("Please enter your name");
+      return;   
+    }
+    
+    if (email === "") {
+      alert("Please enter your email");
+      return;
+    }
+    
+    if (message === "") {
+      alert("Please write a message");
+      return;
+    }
+    
+    document.getElementById("formContainer").style.display = "none";
+    document.getElementById("thanksMessage").style.display = "block";
+  });
+</script>         
 </body>
 </html>
